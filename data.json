@@ -4,7 +4,7 @@
       "item": 1,
       "ambito": "Produto",
       "tema": "Jornada de Cliente | Aumento de Capital & Alteração coberturas - PRO RATA",
-      "estado": "Dev Testing",
+      "estado": "On Hold",
       "team": "CORE",
       "dt_prod": "",
       "dt_train": "",
@@ -12,8 +12,8 @@
       "change_id": "HELP-22263",
       "notes": [
         {
-          "date": "20/11/2026",
-          "text": "Dev testing"
+          "date": "18/12/2026",
+          "text": "no evolution. Waiting tests in dev"
         }
       ]
     },
@@ -21,7 +21,7 @@
       "item": 17,
       "ambito": "FH2.0",
       "tema": "Fluxo de Pré-Autorizações e Reembolsos com a Companhia",
-      "estado": "Pending FH",
+      "estado": "Dev Testing",
       "team": "CORE/WKF",
       "dt_prod": "09/06/2026",
       "dt_train": "04/05/2026",
@@ -29,8 +29,8 @@
       "change_id": "HELP-22257",
       "notes": [
         {
-          "date": "17/10/2026",
-          "text": "duplicate encounters notification HELP-28068 - WKF team - implemented only at 15/12/2026"
+          "date": "18/12/2026",
+          "text": "WKF-2620 in dev testing"
         }
       ]
     },
@@ -46,8 +46,8 @@
       "change_id": "HELP-22371",
       "notes": [
         {
-          "date": "01/11/2026",
-          "text": "HELP-26649 waiting for effort and implementation plan"
+          "date": "11/12/2026",
+          "text": "shared possible calendar to close it at the end of the 1Q 2027. Ask WKF team to review it"
         }
       ]
     },
@@ -63,8 +63,8 @@
       "change_id": "HELP-22261",
       "notes": [
         {
-          "date": "27/11/2026",
-          "text": "Train approved CORE. Still waiting deploy Claims API - IBG"
+          "date": "18/12/2026",
+          "text": "IBG deployed in train"
         }
       ]
     },
@@ -157,7 +157,7 @@
       "item": 43,
       "ambito": "Sinistros",
       "tema": "Processo de Recuperação da Divida",
-      "estado": "On Hold",
+      "estado": "In Progress",
       "team": "CORE",
       "dt_prod": "",
       "dt_train": "",
@@ -165,8 +165,8 @@
       "change_id": "",
       "notes": [
         {
-          "date": "20/11/2026",
-          "text": "moved to sprint 25/11/26 -15/12/26"
+          "date": "18/12/2026",
+          "text": "in progress this sprint 16/12/26 - 05/01/2027"
         }
       ]
     },
@@ -220,34 +220,18 @@
           "text": "Planned to be deployed in Prod at february 2027"
         }
       ]
-    },
-    {
-      "item": 68,
-      "ambito": "Subscrição",
-      "tema": "TUW Histórico de Estados",
-      "estado": "Train Testing",
-      "team": "IBG",
-      "dt_prod": "",
-      "dt_train": "",
-      "jira": "GDP-1966",
-      "change_id": "HELP-24759",
-      "notes": [
-        {
-          "date": "30/10/2026",
-          "text": "Train Testing. AEGON already informed and shared all technical info to test it"
-        }
-      ]
     }
   ],
   "summary": {
-    "Dev Testing": 1,
+    "On Hold": 1,
     "Backlog": 20,
-    "Closed": 34,
+    "Closed": 35,
     "Canceled": 3,
-    "Pending FH": 2,
-    "Train Testing": 2,
+    "Dev Testing": 1,
+    "Pending FH": 1,
+    "Train Testing": 1,
     "Pending ASP": 8,
-    "On Hold": 1
+    "In Progress": 1
   },
   "inactiveItems": [
     {
@@ -1175,6 +1159,23 @@
       ]
     },
     {
+      "item": 68,
+      "ambito": "Subscrição",
+      "tema": "TUW Histórico de Estados",
+      "estado": "Closed",
+      "team": "IBG",
+      "dt_prod": "17/12/2026",
+      "dt_train": "",
+      "jira": "GDP-1966",
+      "change_id": "HELP-24759",
+      "notes": [
+        {
+          "date": "18/12/2026",
+          "text": "Deployed at 17/12/2026"
+        }
+      ]
+    },
+    {
       "item": 69,
       "ambito": "FH2.0",
       "tema": "Relacionar elegibilidades",
@@ -1226,8 +1227,8 @@
       ]
     }
   ],
-  "dateStr": "29 / 11 / 2026",
-  "importedFile": "PDS Iniciativas Tecnologia 27112026.xlsx",
-  "importedAt": "29/11/2026 às 18:44",
+  "dateStr": "21 / 12 / 2026",
+  "importedFile": "PDS Iniciativas Tecnologia 18122026.xlsx",
+  "importedAt": "21/12/2026 às 00:16",
   "execReport": "Overall Status — Portfolio remains healthy with 22 active initiatives and 28 of 68 completed (41%). Delivery momentum is strong this week, with five items reaching Train Testing. The main constraint is now on AEGON's side: 11 initiatives are Pending ASP, representing half of the active portfolio.\nThis Week's Progress\n\nFive initiatives advanced to Train Testing: #17 (Pré-Autorizações e Reembolsos), #18 (Subscrição Clínica FHnet), #26 (Acesso Detalhe da Factura), #55 (ASP Change Contact Method) and #56 (ASP SMS Token)\n#23 (Autorização — Histórico de Utilização FH NET) progressed from Dev Testing to Dev Approved\n#43 (Processo de Recuperação da Dívida) was moved from In Progress to On Hold pending alignment\n\nKey Actions Required\n\nPrioritise the 11 initiatives in Pending ASP — these are the primary bottleneck to portfolio throughput and to converting the five new Train Testing items into production\nProvide direction on #43 to resume execution and exit On Hold status\nReschedule and address the overdue milestones on #15 (Alinhamento dos Ambientes, Prod due 30/06/2025) and #23 (Train Testing originally due 28/04/2026)\nOpus 4.7 Adaptive"
 }
